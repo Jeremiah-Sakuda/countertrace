@@ -1,0 +1,596 @@
+{
+  "creator": "Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)",
+  "modules": {
+    "sat_counter": {
+      "attributes": {
+        "hdlname": "sat_counter",
+        "dynports": "00000000000000000000000000000001",
+        "top": "00000000000000000000000000000001",
+        "src": "fixtures/modules/sat_counter/golden.v:3.1-29.10"
+      },
+      "parameter_default_values": {
+        "WIDTH": "00000000000000000000000000000100"
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "rst": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "inc": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "dec": {
+          "direction": "input",
+          "bits": [ 5 ]
+        },
+        "load": {
+          "direction": "input",
+          "bits": [ 6 ]
+        },
+        "load_value": {
+          "direction": "input",
+          "bits": [ 7, 8, 9, 10 ]
+        },
+        "count": {
+          "direction": "output",
+          "bits": [ 11, 12, 13, 14 ]
+        },
+        "at_max": {
+          "direction": "output",
+          "bits": [ 15 ]
+        },
+        "at_min": {
+          "direction": "output",
+          "bits": [ 16 ]
+        }
+      },
+      "cells": {
+        "$fixtures/modules/sat_counter/golden.v:16$eq$14": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:16.22-16.44"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 12, 13, 14 ],
+            "B": [ "1", "1", "1", "1" ],
+            "Y": [ 15 ]
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:17$eq$15": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:17.22-17.44"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 12, 13, 14 ],
+            "Y": [ 16 ]
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:24$logic_and$18": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:24.18-24.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 17 ],
+            "Y": [ 18 ]
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:24$logic_and$20": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:24.18-24.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 18 ],
+            "B": [ 19 ],
+            "Y": [ 20 ]
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:24$logic_not$17": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:24.25-24.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "Y": [ 17 ]
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:24$logic_not$19": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:24.33-24.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 15 ],
+            "Y": [ 19 ]
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:25$add$21": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:25.22-25.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 12, 13, 14 ],
+            "B": [ "1" ],
+            "Y": [ 21, 22, 23, 24 ]
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:26$logic_and$23": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:26.18-26.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 25 ],
+            "Y": [ 26 ]
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:26$logic_and$25": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:26.18-26.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26 ],
+            "B": [ 27 ],
+            "Y": [ 28 ]
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:26$logic_not$22": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:26.25-26.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "Y": [ 25 ]
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:26$logic_not$24": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:26.33-26.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 16 ],
+            "Y": [ 27 ]
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:27$sub$26": {
+          "hide_name": 1,
+          "type": "$sub",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:27.22-27.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 12, 13, 14 ],
+            "B": [ "1" ],
+            "Y": [ 29, 30, 31, 32 ]
+          }
+        },
+        "$procdff$38": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:19.5-28.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 33, 34, 35, 36 ],
+            "Q": [ 11, 12, 13, 14 ]
+          }
+        },
+        "$procmux$27": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:26.18-26.40|fixtures/modules/sat_counter/golden.v:26.14-27.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 12, 13, 14 ],
+            "B": [ 29, 30, 31, 32 ],
+            "S": [ 28 ],
+            "Y": [ 37, 38, 39, 40 ]
+          }
+        },
+        "$procmux$30": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "fixtures/modules/sat_counter/golden.v:24.18-24.40|fixtures/modules/sat_counter/golden.v:24.14-27.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 37, 38, 39, 40 ],
+            "B": [ 21, 22, 23, 24 ],
+            "S": [ 20 ],
+            "Y": [ 41, 42, 43, 44 ]
+          }
+        },
+        "$procmux$33": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "fixtures/modules/sat_counter/golden.v:22.18-22.22|fixtures/modules/sat_counter/golden.v:22.14-27.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 41, 42, 43, 44 ],
+            "B": [ 7, 8, 9, 10 ],
+            "S": [ 6 ],
+            "Y": [ 45, 46, 47, 48 ]
+          }
+        },
+        "$procmux$36": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "fixtures/modules/sat_counter/golden.v:20.13-20.16|fixtures/modules/sat_counter/golden.v:20.9-27.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 45, 46, 47, 48 ],
+            "B": [ "0", "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 33, 34, 35, 36 ]
+          }
+        }
+      },
+      "netnames": {
+        "$0\\count[3:0]": {
+          "hide_name": 1,
+          "bits": [ 33, 34, 35, 36 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:19.5-28.8"
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:24$logic_and$18_Y": {
+          "hide_name": 1,
+          "bits": [ 18 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:24.18-24.29"
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:24$logic_and$20_Y": {
+          "hide_name": 1,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:24.18-24.40"
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:24$logic_not$17_Y": {
+          "hide_name": 1,
+          "bits": [ 17 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:24.25-24.29"
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:24$logic_not$19_Y": {
+          "hide_name": 1,
+          "bits": [ 19 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:24.33-24.40"
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:25$add$21_Y": {
+          "hide_name": 1,
+          "bits": [ 21, 22, 23, 24 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:25.22-25.34"
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:26$logic_and$23_Y": {
+          "hide_name": 1,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:26.18-26.29"
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:26$logic_and$25_Y": {
+          "hide_name": 1,
+          "bits": [ 28 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:26.18-26.40"
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:26$logic_not$22_Y": {
+          "hide_name": 1,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:26.25-26.29"
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:26$logic_not$24_Y": {
+          "hide_name": 1,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:26.33-26.40"
+          }
+        },
+        "$fixtures/modules/sat_counter/golden.v:27$sub$26_Y": {
+          "hide_name": 1,
+          "bits": [ 29, 30, 31, 32 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:27.22-27.34"
+          }
+        },
+        "$procmux$27_Y": {
+          "hide_name": 1,
+          "bits": [ 37, 38, 39, 40 ],
+          "attributes": {
+          }
+        },
+        "$procmux$30_Y": {
+          "hide_name": 1,
+          "bits": [ 41, 42, 43, 44 ],
+          "attributes": {
+          }
+        },
+        "$procmux$33_Y": {
+          "hide_name": 1,
+          "bits": [ 45, 46, 47, 48 ],
+          "attributes": {
+          }
+        },
+        "at_max": {
+          "hide_name": 0,
+          "bits": [ 15 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:13.29-13.35"
+          }
+        },
+        "at_min": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:14.29-14.35"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:6.29-6.32"
+          }
+        },
+        "count": {
+          "hide_name": 0,
+          "bits": [ 11, 12, 13, 14 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:12.29-12.34"
+          }
+        },
+        "dec": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:9.29-9.32"
+          }
+        },
+        "inc": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:8.29-8.32"
+          }
+        },
+        "load": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:10.29-10.33"
+          }
+        },
+        "load_value": {
+          "hide_name": 0,
+          "bits": [ 7, 8, 9, 10 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:11.29-11.39"
+          }
+        },
+        "rst": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "fixtures/modules/sat_counter/golden.v:7.29-7.32"
+          }
+        }
+      }
+    }
+  }
+}

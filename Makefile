@@ -3,7 +3,7 @@ PYTHON ?= $(shell [ -x .venv/bin/python ] && echo .venv/bin/python || echo pytho
 VENV_PYTHON := .venv/bin/python
 PYTHON_GUARD = $(PYTHON) -c 'import sys; sys.exit("Countertrace needs Python 3.11 or newer; found " + sys.version.split()[0] + ". Run: make setup PYTHON=python3.12") if sys.version_info < (3, 11) else None'
 
-.PHONY: setup check test test-integration doctor image serve web static-demo
+.PHONY: setup check test test-integration doctor image serve web static-demo analyzer
 
 setup:
 	@$(PYTHON_GUARD)
@@ -19,11 +19,15 @@ check: test
 # Unit tests and negative controls for trusted parsers; no Docker required.
 test:
 	@$(PYTHON_GUARD)
-	PYTHONPATH=src $(PYTHON) -m unittest tests.test_contract tests.test_admission tests.test_evidence tests.test_model tests.test_audit tests.test_runner tests.test_recording tests.test_interface_map tests.test_server tests.test_repair tests.test_static_demo tests.test_learning tests.test_audit_matrix tests.test_checks tests.test_feedback_comparison
+	PYTHONPATH=src $(PYTHON) -m unittest tests.test_contract tests.test_admission tests.test_evidence tests.test_model tests.test_audit tests.test_runner tests.test_recording tests.test_interface_map tests.test_server tests.test_repair tests.test_static_demo tests.test_learning tests.test_audit_matrix tests.test_checks tests.test_feedback_comparison tests.test_cone
 
 # Runs real RTL in the isolated verifier image. Requires Docker and `make image`.
 test-integration:
 	PYTHONPATH=src $(PYTHON) -m unittest -v tests.test_integration
+
+# C++ netlist analyzer and its GoogleTest suite. Requires CMake, Ninja, and a C++17 compiler.
+analyzer:
+	cd analyzer && cmake --preset release && cmake --build --preset release && ctest --preset release
 
 doctor:
 	PYTHONPATH=src $(PYTHON) -m countertrace doctor

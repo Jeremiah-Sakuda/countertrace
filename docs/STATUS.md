@@ -1,5 +1,15 @@
 # Implementation status
 
+## December 4 netlist analyzer (C++)
+
+Added `analyzer/`, a C++17 command-line tool (`ct-netlist`) that reads Yosys `write_json` netlists and reports combinational loops (Tarjan), logic depth between registers (longest path over a topological order), and cone of influence. See [its README](../analyzer/README.md). It is separate from the verification pipeline: the gate, the verifier image and the web interface are unchanged.
+
+Observed locally on Windows with Clang 23.1.6 and Yosys 0.71: the seven catalog golden modules are loop-free with register-to-register depths 3 to 16; the two deliberately bad designs are flagged (one loop of two cells; depth 48 against a limit of 16); loop results equal Yosys `scc` on six designs and depth equals `ltp -noff` on the five loop-free ones. PicoRV32 at gate level (9,442 cells, 22,229 edges) takes about 2.3 ms for all three analyses and about 56 ms including reading the JSON, median of 30 runs on one laptop. The sources are clean under `-Werror` and `clang-tidy`.
+
+**Not yet executed:** the GoogleTest suite and the AddressSanitizer build. They compile, but Windows Smart App Control on the development machine blocks the unsigned binaries. The new `analyzer` CI job runs them; it has not run yet. Nine new Python unit tests for the mutant-matching logic pass.
+
+[Cone-pruning experiment](../analyzer/experiments/cone-pruning.json): over the eight recorded mutant runs (320 mutants), a cone-of-influence prediction of unkillable mutants produced no contradiction with the recorded solver outcomes and also predicted none, because every recorded property set observes every output. All 320 recorded (mutant, failed assertion) pairs lie inside that assertion's cone. This is a static comparison against existing evidence; no solver or model was run, and the gate does not use the prediction.
+
 ## October 30 publication of the October 16 results
 
 Added the paired recovery pilot and synthetic FIFO end-to-end findings to the check-writing homepage, using the committed summary directly. The page reports detailed feedback 3/6 versus rejection-only 4/6, no demonstrated advantage, all 18 model calls and approximately $0.46 estimated inference, and the successful repair under 11 unchanged obligations. The false interpretation conflict and two unsupported explanation citations remain disclosed. Links pin the complete report, every comparison response, and end-to-end evidence to `6a17c53`; historical outcomes were not rewritten. No new model evaluation was made for this publication; CI separately reruns the existing verifier and replay suites.

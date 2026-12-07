@@ -35,6 +35,41 @@ jobs:
         working-directory: apps/web
         run: npm ci && npm test && npm run build
 
+  analyzer:
+    # C++ netlist analyzer: GoogleTest under AddressSanitizer and
+    # UndefinedBehaviorSanitizer, clang-tidy, then a PicoRV32 benchmark and the
+    # cone-of-influence comparison against recorded solver outcomes.
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: "3.14"
+      - name: Install build tools and Yosys
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends clang clang-tidy ninja-build
+          python -m pip install yowasp-yosys==0.71.0.0.post1285
+      - name: Tests under AddressSanitizer and UndefinedBehaviorSanitizer
+        working-directory: analyzer
+        run: cmake --preset asan && cmake --build --preset asan && ctest --preset asan
+      - name: clang-tidy
+        working-directory: analyzer
+        run: cmake --preset tidy && cmake --build --preset tidy
+      - name: Optimized build and tests
+        working-directory: analyzer
+        run: cmake --preset release && cmake --build --preset release && ctest --preset release
+      - name: PicoRV32 benchmark
+        run: |
+          python scripts/export_netlists.py --picorv32 --skip-fixtures
+          for netlist in picorv32_word picorv32_gates; do
+            analyzer/build/release/ct-netlist report "analyzer/build/picorv32/$netlist.json" --max-depth 100
+            analyzer/build/release/ct-netlist bench "analyzer/build/picorv32/$netlist.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+      - name: Cone predictions never contradict recorded solver outcomes
+        run: python scripts/cone_prune_experiment.py --no-write
+
   verifier:
     # Builds the pinned verifier image (downloads the OSS CAD Suite release and
     # checks its SHA-256) and runs real RTL inside it.

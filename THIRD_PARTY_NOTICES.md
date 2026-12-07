@@ -22,6 +22,16 @@ The verifier image is built locally by `countertrace build-image` from [verifier
 
 The pinned tool versions observed in each run are recorded in its evidence manifest.
 
+## Netlist analyzer
+
+The C++ analyzer in `analyzer/` has no runtime dependencies. Nothing below is stored in this repository.
+
+| Component | Pin | License | Use |
+| --- | --- | --- | --- |
+| GoogleTest v1.17.0 | commit `52eb8108c5bdec04579160ae17225d66034bd723` | BSD-3-Clause | Fetched by CMake at configure time to build the tests. https://github.com/google/googletest |
+| PicoRV32 | commit `ef203c2b0a3fb793280f5114941416c425c5b461`, `picorv32.v` SHA-256 `0836050971b3c6cdd28ac3b1e5719a67fb645161912bef1e472e63995ceb0622` | ISC, Copyright (C) 2015 Claire Xenia Wolf | Downloaded by `scripts/export_netlists.py --picorv32` as a benchmark input. https://github.com/YosysHQ/picorv32 |
+| YoWASP Yosys 0.71.0.0.post1285 | PyPI release | ISC | Optional way to run Yosys for `scripts/export_netlists.py`; it wrote the netlists in `analyzer/tests/data/`, which are derived from this project's own RTL. https://pypi.org/project/yowasp-yosys/ |
+
 ## Web interface dependencies
 
 The web interface in `apps/web` depends on npm packages (React, Vite, TypeScript, lucide-react, and their transitive dependencies) under their own licenses, listed in `apps/web/package-lock.json`. The production build bundles React and lucide-react (MIT and ISC). Fonts Newsreader, DM Sans, and JetBrains Mono are loaded from Google Fonts under the SIL Open Font License 1.1.

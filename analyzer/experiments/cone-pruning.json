@@ -1,0 +1,2591 @@
+{
+  "schema": "countertrace-cone-pruning-experiment/1",
+  "note": "Offline comparison against recorded solver outcomes. The gate does not use this prediction.",
+  "yosys": "Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)",
+  "summary": {
+    "mutants": 320,
+    "matched": 320,
+    "killed": 298,
+    "survived": 0,
+    "equivalent": 22,
+    "unresolved": 0,
+    "predicted_unkillable": 0,
+    "predicted_and_survived": 0,
+    "predicted_and_equivalent": 0,
+    "predicted_and_unresolved": 0,
+    "kill_checks": 320,
+    "contradictions": 0,
+    "solver_runs_recorded": 640,
+    "solver_runs_avoidable": 0
+  },
+  "runs": [
+    {
+      "run": "rec-20261009-130847-che-c5ecc4/round-0/mutants",
+      "top": "fifo",
+      "params": {
+        "DEPTH": 4,
+        "WIDTH": 8
+      },
+      "design_cells": 35,
+      "observed_outputs": {
+        "(assume) $props.sv:16$assume$84": [],
+        "dout_after_read": [
+          "dout"
+        ],
+        "empty_flag": [
+          "empty"
+        ],
+        "full_flag": [
+          "full"
+        ]
+      },
+      "unobserved_outputs": [],
+      "cells_in_observed_cone": 35,
+      "mutants": 40,
+      "matched": 40,
+      "killed": 39,
+      "survived": 0,
+      "equivalent": 1,
+      "unresolved": 0,
+      "predicted_unkillable": 0,
+      "predicted_and_survived": 0,
+      "predicted_and_equivalent": 0,
+      "predicted_and_unresolved": 0,
+      "kill_checks": 42,
+      "sole_observer": {
+        "dout_after_read": 21,
+        "empty_flag": 2,
+        "full_flag": 3
+      },
+      "contradictions": [],
+      "rows": [
+        {
+          "mutant": 1,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 2,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 3,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 4,
+          "cell": "$procmux$79",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 5,
+          "cell": "$eq$golden.v:27$28",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 6,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 7,
+          "cell": "$eq$golden.v:27$28",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 8,
+          "cell": "$procmux$82",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 9,
+          "cell": "$memrd$\\mem$golden.v:41$41",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 10,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 11,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 12,
+          "cell": "$procdff$96",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 13,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 14,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 15,
+          "cell": "$add$golden.v:45$43",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 16,
+          "cell": "$procmux$65_CMP0",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 17,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 18,
+          "cell": "$procmux$85",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 19,
+          "cell": "$add$golden.v:42$42",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 20,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 21,
+          "cell": "$procmux$66_CMP0",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 22,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 23,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 24,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 25,
+          "cell": "$auto$proc_memwr.cc:45:proc_memwr$102",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 26,
+          "cell": "$logic_and$golden.v:25$27",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 27,
+          "cell": "$procdff$96",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 28,
+          "cell": "$sub$golden.v:46$44",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 29,
+          "cell": "$procdff$97",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 30,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 31,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 32,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 33,
+          "cell": "$ne$golden.v:24$24",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 34,
+          "cell": "$procmux$82",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 35,
+          "cell": "$procmux$71",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 36,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 37,
+          "cell": "$add$golden.v:38$40",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 38,
+          "cell": "$ne$golden.v:25$26",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 39,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 40,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        }
+      ]
+    },
+    {
+      "run": "rec-20261009-131125-ver-1d5579/promoted-checks/promotion/mutants",
+      "top": "fifo",
+      "params": {
+        "DEPTH": 4,
+        "WIDTH": 8
+      },
+      "design_cells": 35,
+      "observed_outputs": {
+        "(assume) $props.sv:16$assume$84": [],
+        "dout_after_read": [
+          "dout"
+        ],
+        "empty_flag": [
+          "empty"
+        ],
+        "full_flag": [
+          "full"
+        ]
+      },
+      "unobserved_outputs": [],
+      "cells_in_observed_cone": 35,
+      "mutants": 40,
+      "matched": 40,
+      "killed": 39,
+      "survived": 0,
+      "equivalent": 1,
+      "unresolved": 0,
+      "predicted_unkillable": 0,
+      "predicted_and_survived": 0,
+      "predicted_and_equivalent": 0,
+      "predicted_and_unresolved": 0,
+      "kill_checks": 42,
+      "sole_observer": {
+        "dout_after_read": 21,
+        "empty_flag": 2,
+        "full_flag": 3
+      },
+      "contradictions": [],
+      "rows": [
+        {
+          "mutant": 1,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 2,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 3,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 4,
+          "cell": "$procmux$79",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 5,
+          "cell": "$eq$golden.v:27$28",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 6,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 7,
+          "cell": "$eq$golden.v:27$28",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 8,
+          "cell": "$procmux$82",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 9,
+          "cell": "$memrd$\\mem$golden.v:41$41",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 10,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 11,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 12,
+          "cell": "$procdff$96",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 13,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 14,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 15,
+          "cell": "$add$golden.v:45$43",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 16,
+          "cell": "$procmux$65_CMP0",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 17,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 18,
+          "cell": "$procmux$85",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 19,
+          "cell": "$add$golden.v:42$42",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 20,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 21,
+          "cell": "$procmux$66_CMP0",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 22,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 23,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 24,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 25,
+          "cell": "$auto$proc_memwr.cc:45:proc_memwr$102",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 26,
+          "cell": "$logic_and$golden.v:25$27",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 27,
+          "cell": "$procdff$96",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 28,
+          "cell": "$sub$golden.v:46$44",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 29,
+          "cell": "$procdff$97",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 30,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 31,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 32,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 33,
+          "cell": "$ne$golden.v:24$24",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 34,
+          "cell": "$procmux$82",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 35,
+          "cell": "$procmux$71",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 36,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 37,
+          "cell": "$add$golden.v:38$40",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 38,
+          "cell": "$ne$golden.v:25$26",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 39,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 40,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        }
+      ]
+    },
+    {
+      "run": "rec-20261009-131239-ver-23bb9f/promoted-checks/promotion/mutants",
+      "top": "fifo",
+      "params": {
+        "DEPTH": 4,
+        "WIDTH": 8
+      },
+      "design_cells": 35,
+      "observed_outputs": {
+        "(assume) $props.sv:16$assume$84": [],
+        "dout_after_read": [
+          "dout"
+        ],
+        "empty_flag": [
+          "empty"
+        ],
+        "full_flag": [
+          "full"
+        ]
+      },
+      "unobserved_outputs": [],
+      "cells_in_observed_cone": 35,
+      "mutants": 40,
+      "matched": 40,
+      "killed": 39,
+      "survived": 0,
+      "equivalent": 1,
+      "unresolved": 0,
+      "predicted_unkillable": 0,
+      "predicted_and_survived": 0,
+      "predicted_and_equivalent": 0,
+      "predicted_and_unresolved": 0,
+      "kill_checks": 42,
+      "sole_observer": {
+        "dout_after_read": 21,
+        "empty_flag": 2,
+        "full_flag": 3
+      },
+      "contradictions": [],
+      "rows": [
+        {
+          "mutant": 1,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 2,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 3,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 4,
+          "cell": "$procmux$79",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 5,
+          "cell": "$eq$golden.v:27$28",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 6,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 7,
+          "cell": "$eq$golden.v:27$28",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 8,
+          "cell": "$procmux$82",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 9,
+          "cell": "$memrd$\\mem$golden.v:41$41",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 10,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 11,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 12,
+          "cell": "$procdff$96",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 13,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 14,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 15,
+          "cell": "$add$golden.v:45$43",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 16,
+          "cell": "$procmux$65_CMP0",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 17,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 18,
+          "cell": "$procmux$85",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 19,
+          "cell": "$add$golden.v:42$42",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 20,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 21,
+          "cell": "$procmux$66_CMP0",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 22,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 23,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 24,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 25,
+          "cell": "$auto$proc_memwr.cc:45:proc_memwr$102",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 26,
+          "cell": "$logic_and$golden.v:25$27",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 27,
+          "cell": "$procdff$96",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 28,
+          "cell": "$sub$golden.v:46$44",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 29,
+          "cell": "$procdff$97",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 30,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 31,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 32,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 33,
+          "cell": "$ne$golden.v:24$24",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 34,
+          "cell": "$procmux$82",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 35,
+          "cell": "$procmux$71",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 36,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 37,
+          "cell": "$add$golden.v:38$40",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 38,
+          "cell": "$ne$golden.v:25$26",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 39,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 40,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        }
+      ]
+    },
+    {
+      "run": "rec-20261009-153159-che-312266/round-1/mutants",
+      "top": "debouncer",
+      "params": {
+        "STABLE": 3
+      },
+      "design_cells": 15,
+      "observed_outputs": {
+        "(assume) $props.sv:13$assume$39": [],
+        "outputs_match": [
+          "clean",
+          "changed"
+        ]
+      },
+      "unobserved_outputs": [],
+      "cells_in_observed_cone": 15,
+      "mutants": 40,
+      "matched": 40,
+      "killed": 27,
+      "survived": 0,
+      "equivalent": 13,
+      "unresolved": 0,
+      "predicted_unkillable": 0,
+      "predicted_and_survived": 0,
+      "predicted_and_equivalent": 0,
+      "predicted_and_unresolved": 0,
+      "kill_checks": 27,
+      "sole_observer": {
+        "outputs_match": 40
+      },
+      "contradictions": [],
+      "rows": [
+        {
+          "mutant": 1,
+          "cell": "$add$golden.v:28$8",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 2,
+          "cell": "$procmux$31",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 3,
+          "cell": "$procdff$38",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 4,
+          "cell": "$procmux$10",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 5,
+          "cell": "$procdff$36",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 6,
+          "cell": "$procdff$36",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 7,
+          "cell": "$procdff$38",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 8,
+          "cell": "$procdff$38",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 9,
+          "cell": "$procmux$16",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 10,
+          "cell": "$procdff$37",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 11,
+          "cell": "$procdff$38",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 12,
+          "cell": "$procmux$13",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 13,
+          "cell": "$procmux$16",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 14,
+          "cell": "$procmux$19",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 15,
+          "cell": "$procdff$38",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 16,
+          "cell": "$add$golden.v:28$8",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 17,
+          "cell": "$procdff$37",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 18,
+          "cell": "$procdff$38",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 19,
+          "cell": "$procmux$22",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 20,
+          "cell": "$procdff$38",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 21,
+          "cell": "$procmux$31",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 22,
+          "cell": "$procmux$10",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 23,
+          "cell": "$procdff$38",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 24,
+          "cell": "$procdff$37",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 25,
+          "cell": "$procdff$38",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 26,
+          "cell": "$add$golden.v:28$8",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 27,
+          "cell": "$procmux$16",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 28,
+          "cell": "$procmux$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 29,
+          "cell": "$procdff$36",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 30,
+          "cell": "$procmux$10",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 31,
+          "cell": "$procdff$38",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 32,
+          "cell": "$procdff$38",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 33,
+          "cell": "$procdff$38",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 34,
+          "cell": "$procmux$28",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 35,
+          "cell": "$add$golden.v:28$8",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 36,
+          "cell": "$procmux$13",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 37,
+          "cell": "$procdff$38",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 38,
+          "cell": "$procmux$19",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 39,
+          "cell": "$procmux$16",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 40,
+          "cell": "$procdff$38",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        }
+      ]
+    },
+    {
+      "run": "rec-20261009-154341-che-06ba10/round-3/mutants",
+      "top": "fifo",
+      "params": {
+        "DEPTH": 4,
+        "WIDTH": 8
+      },
+      "design_cells": 35,
+      "observed_outputs": {
+        "(assume) $props.sv:16$assume$77": [],
+        "dout_after_read": [
+          "dout"
+        ],
+        "empty_matches": [
+          "empty"
+        ],
+        "full_matches": [
+          "full"
+        ]
+      },
+      "unobserved_outputs": [],
+      "cells_in_observed_cone": 35,
+      "mutants": 40,
+      "matched": 40,
+      "killed": 39,
+      "survived": 0,
+      "equivalent": 1,
+      "unresolved": 0,
+      "predicted_unkillable": 0,
+      "predicted_and_survived": 0,
+      "predicted_and_equivalent": 0,
+      "predicted_and_unresolved": 0,
+      "kill_checks": 42,
+      "sole_observer": {
+        "dout_after_read": 21,
+        "empty_matches": 2,
+        "full_matches": 3
+      },
+      "contradictions": [],
+      "rows": [
+        {
+          "mutant": 1,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 2,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 3,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 4,
+          "cell": "$procmux$79",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 5,
+          "cell": "$eq$golden.v:27$28",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 6,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 7,
+          "cell": "$eq$golden.v:27$28",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 8,
+          "cell": "$procmux$82",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 9,
+          "cell": "$memrd$\\mem$golden.v:41$41",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 10,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 11,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 12,
+          "cell": "$procdff$96",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 13,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 14,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 15,
+          "cell": "$add$golden.v:45$43",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 16,
+          "cell": "$procmux$65_CMP0",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 17,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 18,
+          "cell": "$procmux$85",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 19,
+          "cell": "$add$golden.v:42$42",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 20,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 21,
+          "cell": "$procmux$66_CMP0",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 22,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 23,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 24,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 25,
+          "cell": "$auto$proc_memwr.cc:45:proc_memwr$102",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 26,
+          "cell": "$logic_and$golden.v:25$27",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 27,
+          "cell": "$procdff$96",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 28,
+          "cell": "$sub$golden.v:46$44",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 29,
+          "cell": "$procdff$97",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 30,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 31,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 32,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 33,
+          "cell": "$ne$golden.v:24$24",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 34,
+          "cell": "$procmux$82",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 35,
+          "cell": "$procmux$71",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 36,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 37,
+          "cell": "$add$golden.v:38$40",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 38,
+          "cell": "$ne$golden.v:25$26",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 39,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 40,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        }
+      ]
+    },
+    {
+      "run": "rec-20261009-154341-che-06ba10/secondary-depth2/mutants",
+      "top": "fifo",
+      "params": {
+        "DEPTH": 2,
+        "WIDTH": 8
+      },
+      "design_cells": 35,
+      "observed_outputs": {
+        "(assume) $props.sv:16$assume$77": [],
+        "dout_after_read": [
+          "dout"
+        ],
+        "empty_matches": [
+          "empty"
+        ],
+        "full_matches": [
+          "full"
+        ]
+      },
+      "unobserved_outputs": [],
+      "cells_in_observed_cone": 35,
+      "mutants": 40,
+      "matched": 40,
+      "killed": 37,
+      "survived": 0,
+      "equivalent": 3,
+      "unresolved": 0,
+      "predicted_unkillable": 0,
+      "predicted_and_survived": 0,
+      "predicted_and_equivalent": 0,
+      "predicted_and_unresolved": 0,
+      "kill_checks": 41,
+      "sole_observer": {
+        "dout_after_read": 22,
+        "empty_matches": 1,
+        "full_matches": 1
+      },
+      "contradictions": [],
+      "rows": [
+        {
+          "mutant": 1,
+          "cell": "$procmux$90",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 2,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 3,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 4,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 5,
+          "cell": "$procmux$93",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 6,
+          "cell": "$procmux$68",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 7,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 8,
+          "cell": "$ne$golden.v:24$24",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 9,
+          "cell": "$ne$golden.v:25$26",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 10,
+          "cell": "$procmux$88",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 11,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 12,
+          "cell": "$eq$golden.v:27$28",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 13,
+          "cell": "$procmux$64",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 14,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 15,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 16,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 17,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 18,
+          "cell": "$add$golden.v:45$43",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 19,
+          "cell": "$procmux$82",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 20,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 21,
+          "cell": "$auto$proc_memwr.cc:45:proc_memwr$102",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 22,
+          "cell": "$procdff$96",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 23,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 24,
+          "cell": "$procmux$64",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 25,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 26,
+          "cell": "$memrd$\\mem$golden.v:41$41",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 27,
+          "cell": "$sub$golden.v:46$44",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 28,
+          "cell": "$logic_and$golden.v:25$27",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 29,
+          "cell": "$add$golden.v:38$40",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 30,
+          "cell": "$logic_and$golden.v:25$27",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 31,
+          "cell": "$add$golden.v:42$42",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 32,
+          "cell": "$procdff$97",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 33,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 34,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 35,
+          "cell": "$logic_and$golden.v:25$27",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 36,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 37,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 38,
+          "cell": "$add$golden.v:45$43",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 39,
+          "cell": "$procmux$71",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 40,
+          "cell": "$logic_and$golden.v:25$27",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        }
+      ]
+    },
+    {
+      "run": "rec-20261009-154734-ver-dfae43/promoted-checks/promotion/mutants",
+      "top": "fifo",
+      "params": {
+        "DEPTH": 4,
+        "WIDTH": 8
+      },
+      "design_cells": 35,
+      "observed_outputs": {
+        "(assume) $props.sv:16$assume$77": [],
+        "dout_after_read": [
+          "dout"
+        ],
+        "empty_matches": [
+          "empty"
+        ],
+        "full_matches": [
+          "full"
+        ]
+      },
+      "unobserved_outputs": [],
+      "cells_in_observed_cone": 35,
+      "mutants": 40,
+      "matched": 40,
+      "killed": 39,
+      "survived": 0,
+      "equivalent": 1,
+      "unresolved": 0,
+      "predicted_unkillable": 0,
+      "predicted_and_survived": 0,
+      "predicted_and_equivalent": 0,
+      "predicted_and_unresolved": 0,
+      "kill_checks": 42,
+      "sole_observer": {
+        "dout_after_read": 21,
+        "empty_matches": 2,
+        "full_matches": 3
+      },
+      "contradictions": [],
+      "rows": [
+        {
+          "mutant": 1,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 2,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 3,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 4,
+          "cell": "$procmux$79",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 5,
+          "cell": "$eq$golden.v:27$28",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 6,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 7,
+          "cell": "$eq$golden.v:27$28",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 8,
+          "cell": "$procmux$82",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 9,
+          "cell": "$memrd$\\mem$golden.v:41$41",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 10,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 11,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 12,
+          "cell": "$procdff$96",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 13,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 14,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 15,
+          "cell": "$add$golden.v:45$43",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 16,
+          "cell": "$procmux$65_CMP0",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 17,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 18,
+          "cell": "$procmux$85",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 19,
+          "cell": "$add$golden.v:42$42",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 20,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 21,
+          "cell": "$procmux$66_CMP0",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 22,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 23,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 24,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 25,
+          "cell": "$auto$proc_memwr.cc:45:proc_memwr$102",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 26,
+          "cell": "$logic_and$golden.v:25$27",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 27,
+          "cell": "$procdff$96",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 28,
+          "cell": "$sub$golden.v:46$44",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 29,
+          "cell": "$procdff$97",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 30,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 31,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 32,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 33,
+          "cell": "$ne$golden.v:24$24",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 34,
+          "cell": "$procmux$82",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 35,
+          "cell": "$procmux$71",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 36,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 37,
+          "cell": "$add$golden.v:38$40",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 38,
+          "cell": "$ne$golden.v:25$26",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 39,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 40,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        }
+      ]
+    },
+    {
+      "run": "rec-20261009-154833-ver-5bb770/promoted-checks/promotion/mutants",
+      "top": "fifo",
+      "params": {
+        "DEPTH": 4,
+        "WIDTH": 8
+      },
+      "design_cells": 35,
+      "observed_outputs": {
+        "(assume) $props.sv:16$assume$77": [],
+        "dout_after_read": [
+          "dout"
+        ],
+        "empty_matches": [
+          "empty"
+        ],
+        "full_matches": [
+          "full"
+        ]
+      },
+      "unobserved_outputs": [],
+      "cells_in_observed_cone": 35,
+      "mutants": 40,
+      "matched": 40,
+      "killed": 39,
+      "survived": 0,
+      "equivalent": 1,
+      "unresolved": 0,
+      "predicted_unkillable": 0,
+      "predicted_and_survived": 0,
+      "predicted_and_equivalent": 0,
+      "predicted_and_unresolved": 0,
+      "kill_checks": 42,
+      "sole_observer": {
+        "dout_after_read": 21,
+        "empty_matches": 2,
+        "full_matches": 3
+      },
+      "contradictions": [],
+      "rows": [
+        {
+          "mutant": 1,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 2,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 3,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 4,
+          "cell": "$procmux$79",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 5,
+          "cell": "$eq$golden.v:27$28",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 6,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 7,
+          "cell": "$eq$golden.v:27$28",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 8,
+          "cell": "$procmux$82",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 9,
+          "cell": "$memrd$\\mem$golden.v:41$41",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 10,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 11,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 12,
+          "cell": "$procdff$96",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 13,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 14,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 15,
+          "cell": "$add$golden.v:45$43",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 16,
+          "cell": "$procmux$65_CMP0",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 17,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 18,
+          "cell": "$procmux$85",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 19,
+          "cell": "$add$golden.v:42$42",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 20,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 21,
+          "cell": "$procmux$66_CMP0",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 22,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 23,
+          "cell": "$procdff$98",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 24,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 25,
+          "cell": "$auto$proc_memwr.cc:45:proc_memwr$102",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 26,
+          "cell": "$logic_and$golden.v:25$27",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 27,
+          "cell": "$procdff$96",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 28,
+          "cell": "$sub$golden.v:46$44",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 29,
+          "cell": "$procdff$97",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 30,
+          "cell": "$eq$golden.v:28$29",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 31,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 32,
+          "cell": "$procmux$52",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 33,
+          "cell": "$ne$golden.v:24$24",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 34,
+          "cell": "$procmux$82",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 35,
+          "cell": "$procmux$71",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 36,
+          "cell": "$procdff$95",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 37,
+          "cell": "$add$golden.v:38$40",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 38,
+          "cell": "$ne$golden.v:25$26",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "equivalent"
+        },
+        {
+          "mutant": 39,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        },
+        {
+          "mutant": 40,
+          "cell": "$logic_and$golden.v:24$25",
+          "matched": true,
+          "outside_every_cone": false,
+          "outcome": "killed"
+        }
+      ]
+    }
+  ]
+}

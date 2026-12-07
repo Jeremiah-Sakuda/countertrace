@@ -1,0 +1,422 @@
+{
+  "creator": "Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)",
+  "modules": {
+    "seq_detector": {
+      "attributes": {
+        "hdlname": "seq_detector",
+        "top": "00000000000000000000000000000001",
+        "src": "fixtures/modules/seq_detector/golden.v:3.1-28.10"
+      },
+      "parameter_default_values": {
+        "PATTERN": "00000000000000000000000000001011"
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "rst": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "bit_in": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "match": {
+          "direction": "output",
+          "bits": [ 5 ]
+        }
+      },
+      "cells": {
+        "$fixtures/modules/seq_detector/golden.v:23$ne$8": {
+          "hide_name": 1,
+          "type": "$ne",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:23.17-23.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 7, 8 ],
+            "B": [ "0", "0", "1" ],
+            "Y": [ 9 ]
+          }
+        },
+        "$fixtures/modules/seq_detector/golden.v:24$add$9": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:24.25-24.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 7, 8 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 10, 11, 12 ]
+          }
+        },
+        "$fixtures/modules/seq_detector/golden.v:25$eq$11": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:25.41-25.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 13, 14, 15 ],
+            "B": [ "1", "1", "0", "1" ],
+            "Y": [ 16 ]
+          }
+        },
+        "$fixtures/modules/seq_detector/golden.v:25$ge$10": {
+          "hide_name": 1,
+          "type": "$ge",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:25.23-25.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 7, 8 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 17 ]
+          }
+        },
+        "$fixtures/modules/seq_detector/golden.v:25$logic_and$12": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:25.22-25.69"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 17 ],
+            "B": [ 16 ],
+            "Y": [ 18 ]
+          }
+        },
+        "$procdff$24": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:16.5-27.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 19 ],
+            "Q": [ 5 ]
+          }
+        },
+        "$procdff$25": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:16.5-27.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 20, 21, 22, 23 ],
+            "Q": [ 13, 14, 15, 24 ]
+          }
+        },
+        "$procdff$26": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:16.5-27.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 25, 26, 27 ],
+            "Q": [ 6, 7, 8 ]
+          }
+        },
+        "$procmux$14": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "fixtures/modules/seq_detector/golden.v:17.13-17.16|fixtures/modules/seq_detector/golden.v:17.9-26.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 18 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 19 ]
+          }
+        },
+        "$procmux$17": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "fixtures/modules/seq_detector/golden.v:17.13-17.16|fixtures/modules/seq_detector/golden.v:17.9-26.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 13, 14, 15 ],
+            "B": [ "0", "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 20, 21, 22, 23 ]
+          }
+        },
+        "$procmux$19": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:23.17-23.29|fixtures/modules/seq_detector/golden.v:23.13-24.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 7, 8 ],
+            "B": [ 10, 11, 12 ],
+            "S": [ 9 ],
+            "Y": [ 28, 29, 30 ]
+          }
+        },
+        "$procmux$22": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "fixtures/modules/seq_detector/golden.v:17.13-17.16|fixtures/modules/seq_detector/golden.v:17.9-26.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 28, 29, 30 ],
+            "B": [ "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 25, 26, 27 ]
+          }
+        }
+      },
+      "netnames": {
+        "$0\\hist[3:0]": {
+          "hide_name": 1,
+          "bits": [ 20, 21, 22, 23 ],
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:16.5-27.8"
+          }
+        },
+        "$0\\match[0:0]": {
+          "hide_name": 1,
+          "bits": [ 19 ],
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:16.5-27.8"
+          }
+        },
+        "$0\\seen[2:0]": {
+          "hide_name": 1,
+          "bits": [ 25, 26, 27 ],
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:16.5-27.8"
+          }
+        },
+        "$fixtures/modules/seq_detector/golden.v:23$ne$8_Y": {
+          "hide_name": 1,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:23.17-23.29"
+          }
+        },
+        "$fixtures/modules/seq_detector/golden.v:24$add$9_Y": {
+          "hide_name": 1,
+          "bits": [ 10, 11, 12 ],
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:24.25-24.36"
+          }
+        },
+        "$fixtures/modules/seq_detector/golden.v:25$eq$11_Y": {
+          "hide_name": 1,
+          "bits": [ 16 ],
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:25.41-25.68"
+          }
+        },
+        "$fixtures/modules/seq_detector/golden.v:25$ge$10_Y": {
+          "hide_name": 1,
+          "bits": [ 17 ],
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:25.23-25.35"
+          }
+        },
+        "$fixtures/modules/seq_detector/golden.v:25$logic_and$12_Y": {
+          "hide_name": 1,
+          "bits": [ 18 ],
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:25.22-25.69"
+          }
+        },
+        "$procmux$19_Y": {
+          "hide_name": 1,
+          "bits": [ 28, 29, 30 ],
+          "attributes": {
+          }
+        },
+        "bit_in": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:8.17-8.23"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:6.17-6.20"
+          }
+        },
+        "hist": {
+          "hide_name": 0,
+          "bits": [ 13, 14, 15, 24 ],
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:11.15-11.19"
+          }
+        },
+        "match": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:9.17-9.22"
+          }
+        },
+        "next_hist": {
+          "hide_name": 0,
+          "bits": [ 4, 13, 14, 15 ],
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:14.16-14.25"
+          }
+        },
+        "rst": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:7.17-7.20"
+          }
+        },
+        "seen": {
+          "hide_name": 0,
+          "bits": [ 6, 7, 8 ],
+          "attributes": {
+            "src": "fixtures/modules/seq_detector/golden.v:12.15-12.19"
+          }
+        }
+      }
+    }
+  }
+}

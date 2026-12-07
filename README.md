@@ -99,6 +99,7 @@ verifier/           Pinned Dockerfile, in-container worker, trusted harness and 
 apps/web/           React + TypeScript interface (contract, findings, repair/export, audit)
 fixtures/           RTL fixtures, fault library, examples, check sets, timing fixtures
 recorded/           Curated recorded runs served as labeled recorded evidence
+analyzer/           C++17 netlist analyzer over Yosys JSON: loops, logic depth, cone of influence
 tests/              Unit tests, negative controls, Docker integration tests
 docs/               PRD, roadmap, architecture, API, status, reviews
 evaluation/         Evaluation protocol; held-out cases stay local until frozen
