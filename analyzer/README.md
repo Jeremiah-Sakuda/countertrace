@@ -16,7 +16,7 @@ Checked on December 4, 2026, on Windows 11 with Clang 23.1.6 and Yosys 0.71:
 - Loop results equal Yosys's own `scc` pass on six designs, and depth equals `ltp -noff` on the five loop-free ones, including both PicoRV32 netlists (depth 16 at word level, 66 at gate level, no loops).
 - The sources build without warnings under `-Wall -Wextra -Wpedantic -Wshadow -Wconversion -Werror`, and `clang-tidy` with [.clang-tidy](.clang-tidy) reports nothing.
 
-Not yet checked: the GoogleTest suite compiles but **has not been executed**. Windows Smart App Control on the development machine blocks the unsigned test binary and the sanitizer build. The suite and the AddressSanitizer run are set up to execute in the `analyzer` job of [the CI workflow](../.github/workflows/ci.yml); until that job has run, treat the tests as unverified.
+Checked in GitHub Actions on December 6, 2026 ([run 47727135330](https://github.com/Jeremiah-Sakuda/countertrace/actions/runs/47727135330), commit `8486a3a`, Ubuntu): all 85 tests pass under AddressSanitizer and UndefinedBehaviorSanitizer with Clang 21.1.8, and again in the optimized build with GCC 15.2.0; `clang-tidy` reports nothing; the cone experiment below reproduces. These tests cannot run on the Windows development machine, where Smart App Control blocks the unsigned test binary and the sanitizer build, so CI is the only place they have run.
 
 ## Build and test
 
@@ -99,7 +99,7 @@ design fifo (tests/data/sync_fifo.json)
 | Gate level (`synth -flatten`) | 9,442 | 22,229 | 2.3 ms | 53.7 ms | 55.9 ms |
 | Word level (`proc; opt_clean; flatten`) | 879 | 1,944 | 0.16 ms | 11.9 ms | 12.1 ms |
 
-Reading the 5 MB JSON file dominates. Both netlists are loop-free; the deepest register-to-register path is 66 gates, or 16 word-level cells.
+Reading the 5 MB JSON file dominates. Both netlists are loop-free; the deepest register-to-register path is 66 gates, or 16 word-level cells. The same benchmark on a GitHub Actions Ubuntu runner (GCC 15.2.0, run 47727135330) gave 0.83 ms for the three analyses and 20.6 ms end to end at gate level.
 
 ## Experiment: predicting mutants the checks cannot kill
 
